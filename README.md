@@ -1,7 +1,7 @@
 # Spring Autowiring Demo
 
 ## 📋 Overview
-Demonstrates Spring Autowiring using the `@Autowired` annotation with annotation-based configuration.
+Demonstrates Spring Autowiring using the `@Autowired` annotation with **user input functionality**. The application accepts student and course details at runtime using Scanner.
 
 ## 🎯 Concepts Covered
 - ✅ @Component annotation
@@ -9,12 +9,16 @@ Demonstrates Spring Autowiring using the `@Autowired` annotation with annotation
 - ✅ Component scanning
 - ✅ Dependency Injection
 - ✅ XML + Annotation mixed configuration
+- ✅ User input handling with Scanner
+- ✅ Getters and Setters
+- ✅ Constructor overloading
 
 ## 🛠️ Technologies
 - Java 21
 - Spring Boot 3.5.11
 - Spring Context 6.x
 - Maven
+- Scanner (User Input)
 
 ## 🚀 How to Run
 ```bash
@@ -25,12 +29,32 @@ cd Spring-Autowiring
 mvn spring-boot:run
 ```
 
-## 📊 Expected Output
+## 📊 Sample Output
+
+### User Input:
 ```
-Student ID   : 10
-Student Name : Divya
-Gender       : Female
-Course       : Course [id=301, course=Spring Core, dateOfCompletion=25-Jan-2026]
+========== Spring Autowiring Demo ==========
+Enter Student Details:
+==========================================
+
+Enter Student ID: 25
+Enter Student Name: John Doe
+Enter Gender: Male
+
+Enter Course Details:
+Enter Course ID: 101
+Enter Course Name: Advanced Spring
+Enter Date of Completion (DD-MMM-YYYY): 15-Mar-2026
+```
+
+### Application Output:
+```
+=== Student Information ===
+Student ID   : 25
+Student Name : John Doe
+Gender       : Male
+Course Details: Course [id=101, course=Advanced Spring, dateOfCompletion=15-Mar-2026]
+===========================
 ```
 
 ## 📂 Project Structure
