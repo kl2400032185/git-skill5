@@ -86,8 +86,3 @@ The XML configuration tells Spring to scan the `com.klu` package and find all cl
 4. Sees @Autowired in Student → injects Course bean
 5. Application gets fully configured Student object
 
-## 📝 Author
-[Your Name]
-
-## 📅 Date
-[Today's Date]
